@@ -6,7 +6,7 @@
 <title>空車　｜　西環，二〇一〇</title>
 <link rel="license" href="./CREDITS.txt">
 <link rel="help" href="./西環路線.html">
-<link rel="modulepreload" href="./game-972a8d998a98.js">
+<link rel="modulepreload" href="./game-9d6da7c6692c.js">
 <link rel="preload" href="./media/sunset.hdr" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="./media/hdri.hdr" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="./media/shoreline.jpg" as="image" crossorigin="anonymous">
@@ -80,9 +80,20 @@
  position:fixed;top:max(68px,11vh);right:max(3vw,env(safe-area-inset-right));
  width:min(32vw,340px);aspect-ratio:16/9;z-index:12
 }
-#fmSource iframe{display:block;border:0;width:100%;height:100%}
-#fmSource button{position:absolute;right:0;bottom:100%;width:34px;height:30px;font:bold 22px/1 Arial}
-@media (max-aspect-ratio:1/1){#fmSource{width:min(68vw,320px);top:33vh}}
+#fmSource iframe{display:block;position:absolute;top:0;left:0;border:0;width:100%;height:100%}
+#fmSource{color:#fff1d4;font:bold 12px/1.4 "PingFang TC","Microsoft JhengHei",sans-serif;text-shadow:0 1px 3px #000,0 0 5px #000}
+#fmSource button,#fmSource span{position:absolute;top:100%;line-height:34px}
+#fmSource button{right:0;font:inherit;text-shadow:inherit;padding:0 3px;height:34px;color:#ffc16a}
+#fmSource span{left:0;pointer-events:none}
+#radioHUD #fmListen{margin:auto;color:#ffd08b;min-height:32px;letter-spacing:.06em;font-size:max(12px,.85em)}
+@media(pointer:coarse){
+ #fmSource{width:clamp(165px,27vw,246px);top:max(54px,calc(env(safe-area-inset-top) + 46px))}
+ /* Give the player its full control layout even on narrow phone displays. */
+ #fmSource iframe{width:180%;height:180%;transform:scale(.55555556);transform-origin:0 0}
+ #fmSource button{letter-spacing:.04em}
+}
+@media (max-aspect-ratio:1/1){#fmSource{width:min(58vw,290px);top:max(39vh,245px);right:50%;transform:translateX(50%)}}
+@media (min-aspect-ratio:1/1) and (max-width:670px){#fmSource{width:160px;right:1%;top:65px}#fmSource span{font-size:10px}}
 @media(hover:hover){
  #radioHUD [data-station]:hover img{filter:none}
  #radioHUD .fmRow>button:hover{color:var(--amber)}
@@ -258,6 +269,21 @@ button:focus-visible{outline:1px solid #fcccb2;outline-offset:5px}
 }
 .revMark{display:none}
 #touch .reverse .revMark{display:block;position:absolute;bottom:95%;left:0;right:0;color:#ffe1ab;font:bold 16px/1 Arial;text-align:center;letter-spacing:0;text-shadow:0 2px 3px #120801}
+/* Short roadside cues share one slot below the district name. */
+@media (pointer:coarse),(max-width:740px){
+ #hud :is(#hint,#exitHint){
+   top:calc(var(--padT) + 36px);left:var(--safeL);width:max-content;max-width:70vw;
+   text-align:left;line-height:1.48;letter-spacing:.055em;font-size:clamp(12px,1.65vw,14px);font-weight:600;
+   color:#fff1d5;text-shadow:0 1px 3px #100801,0 0 4px #100801;
+   padding:3px 1.5em 3px .58em;border-left:2px solid #eeb752;
+   background:linear-gradient(90deg,#160e09a6,#160e0960 80%,transparent);
+   transition:opacity .22s,transform .22s;pointer-events:none
+ }
+ #hud :is(#hint,#exitHint):empty,#hud #hint:not(:empty) + #exitHint,#hud #navmap.expanded ~ :is(#hint,#exitHint){opacity:0;transform:translateY(-4px)}
+}
+@media(max-width:505px),(pointer:coarse) and (orientation:portrait){
+ #hud :is(#hint,#exitHint){top:calc(var(--padT) + 70px)}
+}
 </style>
 
 <canvas id="game"></canvas><div id="film"></div>
@@ -307,5 +333,5 @@ button:focus-visible{outline:1px solid #fcccb2;outline-offset:5px}
  addEventListener('keyup',e=>{if(e.code===window.startRequested)window.startRequested='key'})
 })()
 </script>
-<script type="module" src="./game-972a8d998a98.js"></script>
+<script type="module" src="./game-9d6da7c6692c.js"></script>
 </html>
