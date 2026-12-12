@@ -6,7 +6,7 @@
 <title>空車　｜　西環，二〇一〇</title>
 <link rel="license" href="./CREDITS.txt">
 <link rel="help" href="./西環路線.html">
-<link rel="modulepreload" href="./game-190057b34036.js">
+<link rel="modulepreload" href="./game-972a8d998a98.js">
 <link rel="preload" href="./media/sunset.hdr" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="./media/hdri.hdr" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="./media/shoreline.jpg" as="image" crossorigin="anonymous">
@@ -294,7 +294,7 @@ button:focus-visible{outline:1px solid #fcccb2;outline-offset:5px}
  function start(code){
    if(!menu.classList.contains('opening'))return
    if(!drive.hidden){drive.click();return}
-   window.startRequested=code||'touch';window.bootGesture?.()
+   window.startRequested=code||'touch';window.startRadio=code==='KeyR';window.bootGesture?.()
    document.getElementById('load').textContent='準備發車…'
  }
  cover.onclick=()=>start()
@@ -302,10 +302,10 @@ button:focus-visible{outline:1px solid #fcccb2;outline-offset:5px}
    if(!menu.classList.contains('opening')||e.altKey||e.metaKey||e.ctrlKey||e.repeat||/^(Control|Alt|Meta|Shift|Tab|F\d+$)/.test(e.code))return
    e.preventDefault();e.stopImmediatePropagation()
    start(e.code)
-   if(!drive.hidden&&['KeyW','ArrowUp'].includes(e.code))dispatchEvent(new KeyboardEvent('keydown',{code:e.code}))
+   if(!drive.hidden&&['KeyW','ArrowUp','KeyR'].includes(e.code))dispatchEvent(new KeyboardEvent('keydown',{code:e.code}))
  })
  addEventListener('keyup',e=>{if(e.code===window.startRequested)window.startRequested='key'})
 })()
 </script>
-<script type="module" src="./game-190057b34036.js"></script>
+<script type="module" src="./game-972a8d998a98.js"></script>
 </html>
