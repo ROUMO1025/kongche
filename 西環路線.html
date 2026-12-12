@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>空車　西環試車路線</title>
+<style>
+:root{color-scheme:dark;--paper:#f3e8d1;--muted:#afc2c1;--coast:#78ddca;--old:#f1aa6d;--edge:#435357}
+*{box-sizing:border-box}
+body{margin:0;background:#151c20;color:var(--paper);font:16px/1.78 "Microsoft JhengHei","PingFang TC",sans-serif}
+main{max-width:1090px;margin:auto;padding:clamp(24px,4vw,52px) 5vw}
+header,nav,.heading,figcaption,.legend{display:flex;align-items:center;justify-content:space-between;gap:.5em 1.35em;flex-wrap:wrap}
+header{border-bottom:1px solid var(--edge);padding-bottom:20px}
+header small{font:600 12px Arial,sans-serif;letter-spacing:.22em;color:var(--muted)}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(23px,3.5vw,34px);line-height:1.4;letter-spacing:.07em;color:#f47c59}
+a{color:inherit;text-underline-offset:.25em}
+header a{background:var(--paper);color:#172023;font-weight:bold;text-decoration:none;padding:7px 21px}
+header a:hover{background:var(--coast)}
+.heading{margin:24px 0 12px;align-items:baseline}
+h2{letter-spacing:.07em;font-size:23px;line-height:1.4}
+h3{font-size:18px;margin-bottom:5px}
+.heading span{font-size:15px;color:var(--muted)}
+.lead{margin:0 0 16px}
+b{color:var(--coast)}
+kbd{font:600 .94em Consolas,monospace;border:1px solid #617073;border-bottom-width:2px;padding:1px 6px;border-radius:3px}
+svg{display:block;width:100%;background:#1e282c;font:bold 19px "Microsoft JhengHei","PingFang TC",sans-serif}
+figcaption{color:var(--muted);font-size:14px;padding:10px 0;border-bottom:1px solid var(--edge)}
+.legend{justify-content:flex-start;color:var(--paper)}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend span::before{content:"";width:26px;border-top:5px solid var(--coast)}
+.legend .city::before{border-color:var(--old)}
+.legend .short::before{border-top:3px dashed var(--coast)}
+.legend .tunnel::before{border-top:3px dashed #ffd99b}
+.directions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(246px,100%),1fr));gap:22px 30px;padding:22px 0 5px}
+.directions p,.lead{color:#d5ddd6}
+.num{display:inline-grid;place-items:center;vertical-align:2px;margin-right:9px;background:var(--paper);color:#192726;border-radius:50%;width:23px;height:23px;font:bold 15px Arial,sans-serif}
+hr{border:none;border-top:1px solid var(--edge);margin:24px 0}
+aside,nav{font-size:14px;color:var(--muted)}
+aside{margin-top:10px}
+.zoom,.zoom+label{display:none}
+@media(max-width:700px){
+  main{padding:20px 4vw 32px}
+  header a{padding:5px 12px;font-size:14px}
+  .heading{margin-top:19px}
+  .zoom{display:block;position:absolute;opacity:0;width:1px;height:1px}
+  .zoom+label{display:inline-block;font-size:14px;color:var(--coast);text-decoration:underline;text-underline-offset:.22em;margin-bottom:8px;cursor:pointer}
+  .zoom:focus-visible+label{outline:2px solid var(--paper)}
+  .zoom:not(:checked)+label .enlarged,.zoom:checked+label .normal{display:none}
+  .plot{overflow:auto}
+  .zoom:checked~.plot svg{min-width:800px}
+  .directions{gap:16px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div><small>SAI WAN　/　2010</small><h1>空車　西環試車路線</h1></div><a href="./index.html">進入駕駛　↗</a></header>
+<section aria-labelledby="coast">
+<div class="heading"><h2 id="coast">觀海公路</h2><span>約 1.77 公里　雙向行車</span></div>
+<p class="lead">片頭出現時，<b>按任意鍵或輕觸螢幕</b>進入駕駛。按住 <kbd>W</kbd> 或手機最右邊的油門踏板，沿地庫箭嘴出車。想先坐車看風景，可按 <kbd>Esc</kbd> 或輕觸「暫停」，選擇自動巡遊。</p>
+<figure>
+<input class="zoom" id="wide" type="checkbox"><label for="wide"><span class="normal">放大路線全圖</span><span class="enlarged">縮回全圖</span></label>
+<div class="plot">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 464" role="img" aria-labelledby="full-title full-desc">
+<title id="full-title">西環與觀海公路全圖</title>
+<desc id="full-desc">北面臨海。從市區西端的丁字路口向西走，經過南北捷徑路口，穿過 176 米長的觀海隧道，繞過西端大彎，向東返回西環大街。也可在隧道前左轉往南，沿捷徑看雙層電車，再左轉向東。</desc>
+<defs>
+  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#285364"/><stop offset="1" stop-color="#1c3944"/></linearGradient>
+  <pattern id="ripples" width="121" height="43" patternUnits="userSpaceOnUse">
+    <path d="M3 15h23m6 0h5m23 18h30m7 0h10M96 5h13" stroke="#7fbbca" opacity=".13" stroke-width="1.5"/>
+  </pattern>
+  <path id="coastline" d="M0 238L30 218 40 172 74 126 126 89 170 78H316C433 78 452 150 550 150H624L660 86H740V94H780V83H819V92H935L1000 114V464H0Z"/>
+  <path id="run" d="M674 185H551C460 185 437 112 321 112H209A134 134 0 0 0 209 380H556C653 380 660 346 735 346H770Q812 346 812 304V245"/>
+  <path id="ring" d="M748 185H733Q721 185 721 173V125M714 125H899Q946 125 946 165V205Q946 245 899 245H714Q674 245 674 205V165Q674 125 714 125"/>
+  <path id="bore" d="M507.32 178.69C458.95 164.08 428.28 128.25 365.81 116.11"/>
+  <g id="point"><circle r="18" fill="#162226"/><circle r="14.5" fill="#f3e8d1"/></g>
+  <path id="arrow" d="M-9-6L7 0-9 6" fill="none" stroke="#133b3b" stroke-width="4.5" stroke-linejoin="round"/>
+</defs>
+<!-- Harbour, seawall and terraced hillside. -->
+<path fill="url(#sea)" d="M0 0H1000V464H0Z"/>
+<path fill="url(#ripples)" d="M0 0H1000V464H0Z"/>
+<use href="#coastline" fill="#223033" stroke="#66878a" stroke-width="3"/>
+<g transform="translate(302 44)" fill="#b8d1c8">
+  <path d="M-34 0H33L24 8H-23ZM-24-10H23L29-3H-29ZM-15-16H11V-11H-18Z"/>
+  <path d="M-19-7H19" stroke="#285363" stroke-width="3" stroke-dasharray="5 3"/>
+  <path d="M-4-16v-8M34 4l45-4M40 7l30 3" stroke="#b8d1c8" stroke-width="1.5"/>
+</g>
+<text x="474" y="62" fill="#b3d4d8" font-size="21" letter-spacing="9">維多利亞港</text>
+<g transform="translate(950 44)" fill="#d8e8dc"><text text-anchor="middle" y="-8" font-size="16">北</text><path d="M0 1L-10 31 0 25 10 31Z"/><path d="M0 1V25L10 31Z" fill="#89b1af"/></g>
+<path fill="#293c36" d="M117 270C88 192 173 130 253 138S351 184 413 193S518 270 463 318S330 336 253 351 129 332 117 270Z"/>
+<g fill="none" stroke="#47594c" opacity=".68" stroke-width="1.5">
+  <path d="M139 264C116 183 198 144 259 159S355 202 403 209 487 273 446 308 332 321 258 333 153 319 139 264Z"/>
+  <path d="M166 258C157 191 216 165 264 183S346 224 389 226 462 272 422 298 345 292 279 308 174 297 166 258Z"/>
+  <path d="M212 256C207 208 246 199 278 215S317 259 357 253 413 276 380 278 336 276 283 286 226 290 212 256Z"/>
+</g>
+<!-- The street grain stops at the road margins. -->
+<g fill="#344247">
+  <path d="M553 220h51v25h-51zM615 220h22v48h-22zM558 259h38v45h-38zM609 280h41v19h-41zM578 314h40v23h-40z"/>
+  <path d="M670 276h46v17h-46zM733 271h36v24h-36zM694 304h58v15h-58zM845 309h44v32h-44zM902 293h35v71h-35zM842 365h37v49h-37zM891 387h58v31h-58zM971 142h29v89h-29z"/>
+  <path d="M696 206h42v16h-42zM746 206h43v16h-43zM747 148h43v12h-43zM840 146h37v17h-37zM888 146h35v38h-35zM877 198h48v24h-48z"/>
+</g>
+<!-- Road casings, shared junctions and direction arrows. -->
+<g stroke="#111d20" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <use href="#run"/><use href="#ring"/>
+  <path stroke-width="14" d="M541 185V380M812 125V245"/>
+  <path stroke="#78ddca" stroke-width="8" stroke-linecap="butt" stroke-dasharray="14 7" d="M541 185V380M812 125V245"/>
+  <use href="#run" stroke="#78ddca" stroke-width="14"/>
+  <use href="#ring" stroke="#f1aa6d" stroke-width="12"/>
+</g>
+<g fill="none" stroke="#ffd99b">
+  <use href="#bore" stroke-width="15"/>
+  <use href="#bore" stroke="#283236" stroke-width="11"/>
+  <use href="#bore" stroke-width="3" stroke-dasharray="9 5"/>
+  <path d="M503 193L512 164M363 131L369 101" stroke-width="5"/>
+  <path d="M445 111V128" stroke-width="2"/>
+</g>
+<text x="450" y="101" fill="#ffd99b" text-anchor="middle" font-size="19">觀海隧道　176 米</text>
+<use href="#arrow" transform="translate(610 185) rotate(180)"/>
+<use href="#arrow" transform="translate(268 112) rotate(180)"/>
+<use href="#arrow" transform="translate(75 246) rotate(90)"/>
+<use href="#arrow" transform="translate(352 380)"/>
+<use href="#arrow" transform="translate(688 352) rotate(-13)"/>
+<use href="#arrow" transform="translate(812 295) rotate(-90)"/>
+<g fill="#f3e8d1" stroke="#17262a" stroke-width="4">
+  <circle cx="541" cy="380" r="8"/><circle cx="748" cy="185" r="10"/><circle cx="812" cy="125" r="7"/>
+</g>
+<g fill="#f3e8d1">
+  <text x="764" y="191" font-size="18">車庫</text>
+  <text x="706" y="109" font-size="17">西環舊街</text>
+  <text x="844" y="111" font-size="17">海旁</text>
+  <text x="830" y="278" font-size="18">西環大街</text>
+  <text x="657" y="225" text-anchor="end" font-size="18">丁字路口</text>
+  <text x="444" y="291" fill="#b0e1d6">南北捷徑</text>
+  <text x="439" y="314" fill="#b0e1d6" font-size="15">雙向電車</text>
+  <text x="828" y="191" fill="#b0e1d6" font-size="17">橫街</text>
+  <text x="712" y="328" fill="#b0e1d6" font-size="17">返回市區</text>
+  <text x="114" y="253" font-size="21">西端大彎</text>
+  <text x="252" y="161" font-size="24" letter-spacing="6" fill="#92e6d6">觀海公路</text>
+  <text x="184" y="420" font-size="18" fill="#b0e1d6" letter-spacing="3">東行直路</text>
+  <text x="972" y="445" text-anchor="end" font-size="14" fill="#b3c3bd">路線示意　市區已放大</text>
+</g>
+<g fill="#17262a" text-anchor="middle" font-family="Arial" font-size="18">
+  <use href="#point" x="674" y="185"/><text x="674" y="191">1</text>
+  <use href="#point" x="541" y="185"/><text x="541" y="191">2</text>
+  <use href="#point" x="812" y="245"/><text x="812" y="251">3</text>
+</g>
+</svg>
+</div>
+<figcaption><div class="legend"><span>觀海公路</span><span class="tunnel">隧道</span><span class="city">市區環線</span><span class="short">捷徑</span></div><span>箭頭為建議行車方向</span></figcaption>
+</figure>
+<div class="directions">
+<div><h3><span class="num">1</span>從車庫上公路</h3><p>保持給油，車輛會在地庫右轉上斜路。出口提示出現時輕按 <kbd>A</kbd> 或「◀」選左轉。等車身回正，在丁字路口減速，按 <kbd>D</kbd> 或「▶」右轉上公路。</p></div>
+<div><h3><span class="num">2</span>穿隧道或看電車</h3><p>直行穿過<b>觀海隧道</b>，沿海岸繞過西端大彎，向東折返。想看 38、92 和 116 號電車，就在隧道前的 2 號路口減速左轉，走南北捷徑，到盡頭再左轉。</p></div>
+<div><h3><span class="num">3</span>返回西環大街</h3><p>沿東行直路駛過緩彎，順着左彎向北。到西環大街可左轉或右轉，直行則可穿過橫街，回到海旁。</p></div>
+</div>
+</section>
+<hr>
+<section aria-labelledby="local">
+<div class="heading"><h2 id="local">西環市區近圖</h2><span>主環線約 623 米</span></div>
+<figure>
+<input class="zoom" id="detail" type="checkbox"><label for="detail"><span class="normal">放大市區近圖</span><span class="enlarged">縮回近圖</span></label>
+<div class="plot">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 415" role="img" aria-label="從車庫向北駛出，右轉經過舊街。直行可到海旁，右轉經商廈接大街返回。中途可經橫街抄近路。市區西端的 1 號路口向西接觀海公路。橫街南面的 3 號路口可出入公路。">
+<path fill="#25434c" d="M405 0H890V72H720V101H405Z"/><text x="554" y="44" fill="#a6cdd1" letter-spacing="9">維 多 利 亞 港</text>
+<path d="M777 123V286" stroke="#586164" stroke-width="30" stroke-dasharray="4 3" />
+<path d="M247 219H171Q151 219 151 199V109M141 109H683Q752 109 752 174V265Q752 331 682 331H138Q75 331 75 263V175Q75 109 141 109" fill="none" stroke="#f1aa6d" stroke-width="12"/>
+<path d="M447 109V331" stroke="#78ddca" stroke-width="9" stroke-dasharray="13 6"/>
+<g fill="#f1aa6d"><path d="M322 94l24 15-24 15ZM737 220l15 22 15-22ZM580 316l-22 15 22 15ZM140 163l11-20 11 20Z"/></g>
+<g fill="#f7ebcb"><text x="193" y="84">西環舊街</text><text x="501" y="84">海旁</text><text x="804" y="218">商廈</text><text x="802" y="247">高架橋</text><text x="458" y="228" fill="#afe2d7">橫街</text><text x="316" y="373">西環大街</text><circle cx="247" cy="219" r="10"/><text x="267" y="226">B1 地下車庫</text><text x="16" y="393" font-size="13" fill="#9bb5b5">路線示意　街廓經過縮編</text></g>
+<path d="M206 210L184 219 206 228ZM142 170L151 148 160 170Z" fill="#f1aa6d"/>
+<path d="M0 219H75M447 331V415" fill="none" stroke="#78ddca" stroke-width="12"/>
+<g fill="#afe2d7" font-size="17">
+  <text x="7" y="196">往公路</text>
+  <text x="464" y="378">往觀海公路</text>
+</g>
+<g fill="#17262a" text-anchor="middle" font-family="Arial" font-size="18">
+  <use href="#point" x="75" y="219"/><text x="75" y="225">1</text>
+  <use href="#point" x="447" y="331"/><text x="447" y="337">3</text>
+</g>
+</svg>
+</div>
+</figure>
+<div class="directions">
+<div><h3>大圈　去海旁看日落</h3><p>出車庫時輕按 <kbd>D</kbd> 選右轉，保持 <kbd>W</kbd> 給油，沿舊街直行過黃格。海旁路段擴至 13.5 米，順着右彎駛入商廈區，經天橋旁的地面街道回大街。</p></div>
+<div><h3>小圈　橫街折返</h3><p>在黃格路口減速右轉，穿過 7.3 米寬的雙向橫街。到 3 號路口右轉，沿大街返回舊街。反方向也可由大街進橫街，迎面望向海港。</p></div>
+</div>
+</section>
+<hr><h2>試駕</h2>
+<div class="directions">
+<div><h3>手機</h3><p>左手按箭嘴轉向，右手按最右邊的踏板加速、旁邊的踏板減速。停定後鬆開再按煞車可倒車。點小地圖展開全圖，點相機切換視角，跟車時可在畫面上左右拖動環顧。</p></div>
+<div><h3>鍵盤</h3><p>W 加速，S 煞車，放開再按可倒車。A / D 轉向，空格手煞，F 響號。1 跟車，2 右軚，3 後座。N 展開或收起地圖，H 隱藏介面，G 切換畫質，R 開收音機，再按或滾輪切台，M 電台靜音，V 環境及車聲，X 復位。手機可按收音機圖示，再輕觸台標。電台經 bilibili 連線播放。若無聲，按歌名展開畫面，再按播放。</p></div>
+<div><h3>雨夜與巡遊</h3><p>由日落開始，連按三次 <kbd>T</kbd> 或輕觸三次時段圖示，經晚霞、入夜跳至<b>雨夜</b>。按 <kbd>Esc</kbd> 或「暫停」可選巡遊，途中按方向鍵或踏板即可接管。</p></div>
+</div>
+<aside>路線以香港西區街景、德輔道中與干諾道一帶為原型，並非按實地街道逐棟重建。路段位置、年份和路線牌均有藝術調整。</aside>
+<hr><nav><a href="https://www.td.gov.hk/filemanager/en/content_5055/V2_07_2024.pdf#page=47">路幅參考</a><a href="https://www.td.gov.hk/filemanager/en/content_5055/V6_03_2026.pdf#page=228">行人空間</a><a href="https://www.td.gov.hk/filemanager/en/content_4926/route_3_eb_to_admiralty_and_mid-levels_areas.pdf">林士街天橋一帶</a><a href="./CREDITS.txt">製作及授權</a></nav>
+</main>
+</body>
+</html>

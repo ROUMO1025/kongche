@@ -1,0 +1,87 @@
+《空車》西環試駕
+片頭採用遊戲內即時渲染的士與停車場，標題及三個台標為原創字樣。
+車載電台採用 bilibili 站外播放器，音樂及影片未收錄在遊戲檔案內。曲目及可用地區以來源平台為準。
+飛吻台　楊千嬅《處處吻》　https://www.bilibili.com/video/BV1kK4y157LJ/
+晚風台　陳慧嫻《千千闋歌》　https://www.bilibili.com/video/BV1EP4y1s7K3/
+發財台　攬佬《八方來財》　https://www.bilibili.com/video/BV1xT6SYXETK/
+
+駕駛員的手與前臂 · Blender Studio Human Base Meshes · CC0
+https://www.blender.org/download/demo-files/#human-base-meshes
+Pablo Mesquida 的簡化網格 https://github.com/PabloMesquida/the-hand
+重新調整手指抓握、前臂姿態、光影及膚色，加入手錶與袖口。
+香港街道環境錄音　LS_34271_HK_BusyStreet.wav by kevp888
+https://freesound.org/people/kevp888/sounds/465660/
+CC BY 4.0　https://creativecommons.org/licenses/by/4.0/
+Freesound 的 MP3 版本，遊戲中循環、調整音量，與車輛實錄及合成路噪混音。
+
+夜雨環境錄音 · Rain (loopable) · Ylmir · 2016
+https://opengameart.org/content/rain-loopable
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+採用 Rain MP3.zip 內的 1.mp3，錄於窗前。遊戲中循環播放，按雨勢、車廂及車庫位置調整音量與濾波。
+
+Three.js r170, MIT, copyright Three.js Authors. See vendor/LICENSE-three.txt.
+
+背景的士 · Hong Kong Taxi — Goedude
+https://sketchfab.com/3d-models/hong-kong-taxi-b4e5ecc01a6e41e9a383302e728c8535
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+來源 AllenAI Objaverse，經 Blender 減面、調整玻璃和輪組、比例與車牌。
+舊樓 · LOW POLY - ASIAN TOWER BLOCK — Colin.Greenall
+https://sketchfab.com/3d-models/low-poly-asian-tower-block-694adf5094fa41f99a245ed822293f47
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+合併網格、調整方向、壓縮貼圖並按街廓排布。
+Poly Haven · CC0 · https://polyhaven.com/license
+Concrete Road Barrier (Amal Kumar) · https://polyhaven.com/a/concrete_road_barrier
+Asphalt 01 · https://polyhaven.com/a/asphalt_01
+Modern Evening Street HDRI · https://polyhaven.com/a/modern_evening_street
+虛構街區外牆包含生成式材質，主車、儀表及駕駛室按參考手工構建，並非原廠 CAD 或實地測繪。
+點火／怠速　Start Engine.wav · henrique85n　Toyota Corolla 2.0
+https://freesound.org/people/henrique85n/sounds/160442/
+車內運轉　Car Toyota interior ignition key engine rev 1 mono.mp3 · Stephane_Carreau
+https://freesound.org/people/Stephane_Carreau/sounds/505560/
+均採 CC BY 4.0　https://creativecommons.org/licenses/by/4.0/
+擷取、交叉淡化、循環及變速混音。非 Comfort 原車實錄。
+日落天空 · The Sky Is On Fire · https://polyhaven.com/a/the_sky_is_on_fire · CC0
+Toyota Crown Super Deluxe Mild Hybrid · Thomas Roland Andrasfi
+https://sketchfab.com/3d-models/toyota-crown-super-deluxe-mild-hybrid-6e357d856df44d98a615cac1d0c30b56
+Bus · businessyuen
+https://sketchfab.com/3d-models/bus-cc159e95590b49999c6e08793eb0a76a
+二者均為 CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · 經 Objaverse 取得。
+Blender 重整網格、尺寸及朝向，修改車牌、車身材質、路線牌與燈光。巴士路線為遊戲虛構。
+Hong Kong - 2013-08-04 - North point - Wai Chan · Pierre-Selim Huard
+https://commons.wikimedia.org/wiki/File:Hong_Kong_-_2013-08-04_-_North_point_-_Wai_Chan.jpg
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/
+Wikimedia thumbnail, segmented daytime skyline, colour grading, cylindrical projection and simulated water reflections.
+Garage Floor · Jenelle van Heerden · https://polyhaven.com/a/garage_floor · CC0
+FedEx van · memoov · https://sketchfab.com/3d-models/fedex-van-554a6a4d30d342f2aca8735aaa69f954
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · 經 AllenAI Objaverse 取得。
+修改車身、去除貨運標誌、調整材質及燈光、改成香港車牌。巴士亦加入雙層座椅、燈管、扶手與玻璃。
+車廂皮紋 · ambientCG Leather 027 · CC0 · https://ambientcg.com/a/Leather027
+座艙造型參考 WiNG 實車照片 · https://commons.wikimedia.org/wiki/File:HKToyotaComfortInterior.jpg
+香港夜景 Hong Kong Panorama at night · Florian Lindner
+https://commons.wikimedia.org/wiki/File:Hong_Kong_Panorama_at_night.jpg · CC BY 2.5 · https://creativecommons.org/licenses/by/2.5/
+投影於遠景，取海岸帶、校平及調色，模擬水面倒影。
+收費卡依香港運輸署歷史數據重排 · https://www.td.gov.hk/filemanager/en/content_1122/taxi28.pdf
+車輛遠景版本經簡化、重設材質與車牌。小巴以 Blender 建模，非車廠授權模型。
+道路、樓宇、港口及高架橋均為虛構縮景。
+
+車流與駕駛音效
+以下六段實錄採 CC0 1.0，取用片段、均衡、循環、淡入淡出和空間混音。
+https://creativecommons.org/publicdomain/zero/1.0/
+濕路小車 · nsdhhdw · https://freesound.org/people/nsdhhdw/sounds/838723/
+貨車駛過 · SamuelGremaud · https://freesound.org/people/SamuelGremaud/sounds/536961/
+兩車碰撞 · PauliusI · https://freesound.org/people/PauliusI/sounds/346299/
+車身輕敲 · harrisonlace · https://freesound.org/people/harrisonlace/sounds/798843/
+金屬摩擦 · lori.mortimer · https://freesound.org/people/lori.mortimer/sounds/745757/
+柏油路行車 · orlandorizo · https://freesound.org/people/orlandorizo/sounds/591079/
+
+粵語對白
+下列實錄採 CC BY 4.0，遊戲內按情景播放，調整音量、低通、聲像及淡入淡出。錄音者未參與遊戲製作。
+https://creativecommons.org/licenses/by/4.0/
+Li Cheuk Wing / eduhk-compling · s020.wav, s090.wav
+https://huggingface.co/datasets/eduhk-compling/1162747_LiCheukWing
+cantonesespoken / Tatoeba · https://tatoeba.org/en/user/profile/cantonesespoken
+錄音編號 1038742 · 原句 tigro1973 · https://tatoeba.org/en/sentences/show/1068949
+錄音編號 990519 · 原句 nickyeow · https://tatoeba.org/en/sentences/show/1667942
+錄音編號 1025694 · 原句 nickyeow · https://tatoeba.org/en/sentences/show/5793000
+錄音編號 990544 · 原句 nickyeow · https://tatoeba.org/en/sentences/show/6475104
+錄音授權資料 https://downloads.tatoeba.org/exports/per_language/yue/yue_sentences_with_audio.tsv.bz2
